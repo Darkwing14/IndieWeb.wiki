@@ -1,0 +1,3 @@
+The [Database](https://darkwing14.github.io/IndieWeb/database) is a list of all [Cities](https://github.com/Darkwing14/IndieWeb/wiki/city) that was made so they can be better kept track of. The database can be used to locate a City if you do not know it's exact name, but know it's general name. E.g. you know a city is 'test' something and then you find 'testsite'.
+
+The database has a single link going back to the main page, all other links link to a City.
