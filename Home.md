@@ -1,0 +1,2 @@
+# Welcome to the (Github) IndieWeb wiki!
+Yeah, I made a wiki, why? I wanted to document certain things. Not everything will have a page in the Wiki. This Wiki can also be used to generally search for IndieWeb content. It's hosted on GitHub.
