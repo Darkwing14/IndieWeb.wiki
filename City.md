@@ -1,0 +1,1 @@
+In the IndieWeb, a **city** is a website hosted on the IndieWeb via the city folder. City may also refer to the city folder in itself. Cities are usually created either by the owner of IndieWeb, or by a pull request. They use the HTML format, and can range from Plain static websites to packaged TurboWarp projects.
