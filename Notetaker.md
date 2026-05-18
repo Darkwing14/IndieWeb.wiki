@@ -1,0 +1,1 @@
+Notetaker is a [City](https://github.com/Darkwing14/IndieWeb/wiki/City) on indieweb that is in beta, as of writing this article, It features a prompt that, when you type text into it, it adds it to a persistent note. Typing ":clear" will clear this note, if the note is empty, it may display a dango cat. It is found [here.](https://darkwing14.github.io/IndieWeb/city/notetaker)
